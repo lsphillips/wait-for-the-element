@@ -63,7 +63,7 @@
 
     "scripts" :
     {
-        "test:lint" : "oxlint",
+        "test:lint" : "oxlint --deny-warnings",
         "test:unit" : "node --test",
         "test" : "npm run test:lint && npm run test:unit",
         "build" : "node build.js",
