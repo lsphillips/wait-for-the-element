@@ -76,7 +76,7 @@ npm install wait-for-the-element
 
 ### Building
 
-You can build UMD and ESM versions of this module that are both ES5 compatible and minified:
+You can use esbuild to generate minified CommonJS and ESM bundles:
 
 ``` sh
 npm run build
@@ -90,7 +90,7 @@ This module also has a robust test suite:
 npm test
 ```
 
-This includes a code quality check using ESLint. Please refer to the `eslint.config.js` files to familiar yourself with the rules.
+This includes a code quality powered by Oxlint.
 
 ## License
 

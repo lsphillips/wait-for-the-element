@@ -1,7 +1,7 @@
 {
     "name" : "wait-for-the-element",
 
-    "version" : "4.0.2",
+    "version" : "5.0.0",
 
     "type" : "module",
 
@@ -29,14 +29,9 @@
 
     "devDependencies" :
     {
-        "rollup" : "4.52.2",
-        "@rollup/plugin-terser" : "0.4.4",
-        "@rollup/plugin-babel" : "6.0.4",
-        "jsdom" : "26.1.0",
-        "eslint" : "9.36.0",
-        "eslint-config-protect-me-from-my-stupidity" : "16.0.0",
-        "@babel/core" : "7.28.4",
-        "@babel/preset-env" : "7.28.3"
+        "oxlint" : "1.96.0",
+        "esbuild" : "0.28.2",
+        "jsdom" : "31.0.1"
     },
 
     "main" : "wait-for-the-element.cjs",
@@ -68,11 +63,16 @@
 
     "scripts" :
     {
-        "test:lint" : "eslint \"**/*.js\"",
+        "test:lint" : "oxlint",
         "test:unit" : "node --test",
         "test" : "npm run test:lint && npm run test:unit",
-        "build" : "rollup --config",
+        "build" : "node build.js",
         "prepack" : "npm run test && npm run build"
+    },
+
+    "allowScripts" :
+    {
+        "esbuild" : true
     },
 
     "types" : "wait-for-the-element.d.ts"
