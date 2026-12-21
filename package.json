@@ -31,7 +31,7 @@
     {
         "oxlint" : "1.96.0",
         "esbuild" : "0.28.2",
-        "jsdom" : "31.0.1"
+        "jsdom" : "31.3.0"
     },
 
     "main" : "wait-for-the-element.cjs",
